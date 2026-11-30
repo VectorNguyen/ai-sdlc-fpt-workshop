@@ -1,0 +1,13 @@
+services:
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "3000:3000"
+    environment:
+      NODE_ENV: production
+      MEMBERS_SEED_PATH: /app/data/members.seed.json
+    volumes:
+      - ./data/members.seed.json:/app/data/members.seed.json:ro
+    restart: unless-stopped
