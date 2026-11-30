@@ -1,0 +1,118 @@
+[
+  {
+    "id": "pm-01",
+    "name": "Nguyễn Minh Quân",
+    "role": "PM",
+    "roleTitle": "Product / Project Manager",
+    "avatarUrl": "/avatars/pm.svg",
+    "bio": "Điều phối lộ trình sản phẩm, chốt phạm vi MVP và giữ nhịp giao hàng đúng tiến độ cho các dự án web/SaaS.",
+    "skills": ["Product Strategy", "Agile / Scrum", "Roadmapping", "Risk Management", "Stakeholder Alignment"],
+    "yearsOfExperience": 6,
+    "experience": "6 năm quản lý dự án phần mềm và sản phẩm số cho doanh nghiệp B2B/SaaS. Chuyên dẫn dắt team đa chức năng (BA, FE, BE, QA) đi từ bài toán nghiệp vụ đến phát hành MVP gọn nhẹ, đo lường bằng chỉ số thực tế.",
+    "highlightProjects": [
+      {
+        "name": "B2B Partner Portal MVP",
+        "role": "Product Manager",
+        "summary": "Định hình phạm vi MVP và rút ngắn thời gian ra mắt từ 16 tuần xuống 6 tuần với tỷ lệ kích hoạt đối tác đạt 68%.",
+        "url": "https://github.com/VectorNguyen/AI_Th-c_Chi-n-"
+      },
+      {
+        "name": "Enterprise Sprint Delivery Kit",
+        "role": "Delivery Lead",
+        "summary": "Chuẩn hóa quy trình lập kế hoạch tuần, đường găng và kiểm thử sau phát hành cho 4 nhóm kỹ thuật."
+      }
+    ],
+    "links": {
+      "linkedin": "https://www.linkedin.com/in/example-pm-team",
+      "github": "https://github.com/example-pm-team",
+      "email": "pm.quan@team-example.dev"
+    }
+  },
+  {
+    "id": "ba-01",
+    "name": "Trần Thảo Vy",
+    "role": "BA",
+    "roleTitle": "Business Analyst",
+    "avatarUrl": "/avatars/ba.svg",
+    "bio": "Chuyển hóa nhu cầu Stakeholder thành đặc tả SRS rõ ràng, tiêu chí chấp nhận kiểm thử được và luồng nghiệp vụ mạch lạc.",
+    "skills": ["Requirements Analysis", "SRS / User Stories", "BPMN", "Acceptance Criteria", "Data Modeling"],
+    "yearsOfExperience": 5,
+    "experience": "5 năm làm Business Analyst cho các nền tảng thương mại điện tử và cổng thông tin doanh nghiệp. Tập trung loại bỏ điểm mơ hồ trước khi code bằng danh sách câu hỏi mở có phương án mặc định và ma trận truy vết AC.",
+    "highlightProjects": [
+      {
+        "name": "Omnichannel Order Workflow Redesign",
+        "role": "Lead Business Analyst",
+        "summary": "Chuẩn hóa 24 User Stories và bộ tiêu chí chấp nhận, giảm 45% lỗi hiểu sai nghiệp vụ trong giai đoạn UAT."
+      },
+      {
+        "name": "Team Showcase SRS & Traceability Pack",
+        "role": "Business Analyst",
+        "summary": "Xây dựng đặc tả FR/NFR, mô hình dữ liệu hồ sơ thành viên và lộ trình mở rộng Phase 2.",
+        "url": "https://github.com/VectorNguyen/AI_Th-c_Chi-n-"
+      }
+    ],
+    "links": {
+      "linkedin": "https://www.linkedin.com/in/example-ba-team",
+      "github": "https://github.com/example-ba-team",
+      "email": "ba.vy@team-example.dev"
+    }
+  },
+  {
+    "id": "fe-01",
+    "name": "Lê Hoàng Nam",
+    "role": "FE",
+    "roleTitle": "Frontend Developer",
+    "avatarUrl": "/avatars/fe.svg",
+    "bio": "Xây dựng giao diện React/Next.js mượt mà, chuẩn Responsive, tối ưu hiệu năng Mobile và khả năng tiếp cận (WCAG).",
+    "skills": ["TypeScript", "Next.js", "React", "Tailwind CSS", "Testing Library", "Web Performance"],
+    "yearsOfExperience": 4,
+    "experience": "4 năm phát triển giao diện web hiện đại với TypeScript strict, Next.js và Tailwind CSS. Chú trọng trải nghiệm người dùng nhất quán trên Desktop/Mobile, trạng thái loading/error rõ ràng và bộ component test tự động.",
+    "highlightProjects": [
+      {
+        "name": "Design System & UI Kit",
+        "role": "Frontend Engineer",
+        "summary": "Xây dựng hơn 40 UI components chuẩn WCAG AA với điểm Lighthouse Performance đạt 96 trên mobile."
+      },
+      {
+        "name": "Interactive Talent Directory",
+        "role": "Lead FE Developer",
+        "summary": "Triển khai bộ lọc thời gian thực, modal hồ sơ chi tiết và cơ chế phục hồi lỗi API thân thiện.",
+        "url": "https://github.com/VectorNguyen/AI_Th-c_Chi-n-"
+      }
+    ],
+    "links": {
+      "linkedin": "https://www.linkedin.com/in/example-fe-team",
+      "github": "https://github.com/example-fe-team",
+      "email": "fe.nam@team-example.dev"
+    }
+  },
+  {
+    "id": "be-01",
+    "name": "Phạm Đức Anh",
+    "role": "BE",
+    "roleTitle": "Backend Developer",
+    "avatarUrl": "/avatars/be.svg",
+    "bio": "Thiết kế kiến trúc dữ liệu, REST API typed an toàn tại mọi boundary và hạ tầng Docker sẵn sàng cho CI/CD.",
+    "skills": ["TypeScript / Node.js", "REST API Design", "Zod Contracts", "SQL / Data Modeling", "Docker", "TDD"],
+    "yearsOfExperience": 5,
+    "experience": "5 năm thiết kế hệ thống Backend và API hướng hợp đồng (contract-first). Ưu tiên thiết kế dễ kiểm thử, tách biệt rõ tầng dữ liệu và giao diện, kèm contract tests và pipeline CI tự động.",
+    "highlightProjects": [
+      {
+        "name": "Typed Directory Service API",
+        "role": "Backend Engineer",
+        "summary": "Thiết kế REST API có kiểm tra schema runtime tại mọi endpoint với độ phủ unit/contract test 98%.",
+        "url": "https://github.com/VectorNguyen/AI_Th-c_Chi-n-"
+      },
+      {
+        "name": "Zero-Downtime Container Pipeline",
+        "role": "Backend & DevOps Engineer",
+        "summary": "Đóng gói multi-stage Docker và thiết lập CI gate (typecheck, test, build) cho toàn đội."
+      }
+    ],
+    "links": {
+      "linkedin": "https://www.linkedin.com/in/example-be-team",
+      "github": "https://github.com/example-be-team",
+      "email": "be.anh@team-example.dev"
+    }
+  }
+]
