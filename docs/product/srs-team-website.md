@@ -2,7 +2,7 @@
 
 > **Chuẩn áp dụng:** `open-sdlc-skills` (`Product: Define`, `Architect: Design`, `PM: Sprint Delivery`, `_shared/labels.md`, `_shared/estimates.md`, `_shared/verification.md`)
 > **Ngày lập:** 2026-11-30
-> **Trạng thái:** `reviewed`, Q1–Q3 đã chốt ngày 2026-11-30 (xem mục 7.1); chờ Stakeholder duyệt toàn bộ SRS để chuyển sang `accepted`
+> **Trạng thái:** `accepted` — Q1–Q3, A1, A4 đã chốt và toàn bộ Phase 1 + Phase 2 đã được triển khai (2026-11-30)
 > **Dữ liệu mẫu (seed):** `docs/product/sample-data/team-website.seed.json`
 > **Chủ sở hữu (Owner):** Stakeholder / PM
 > **Tài liệu nguồn:** `user-story-team-website (1).md` (bản sao giống hệt tại `adlc01-classroom/user-story-team-website.md`), PRD sơ bộ `docs/product/team-website.md`
@@ -272,10 +272,10 @@ Mỗi yêu cầu được ánh xạ trực tiếp từ **AC1–AC5** trong `user
 
 | ID | Câu hỏi / Giả định | Default nếu chưa trả lời | Người quyết định | Trạng thái |
 | :--- | :--- | :--- | :--- | :--- |
-| **A1** | Giả định: giai đoạn MVP cố định đúng 4 thành viên (`PM`, `BA`, `FE`, `BE`), mỗi vai trò 1 người. | Theo User Story | BA / Stakeholder | Cần xác nhận |
-| **A2** | Giả định: chưa có dữ liệu analytics nền; cần gắn đo lường cơ bản khi launch để xác lập baseline cho Success Metrics. | Gắn event tracking tối thiểu | PM / FE | Cần xác nhận |
-| **A3** | Giả định: tên, ảnh, bio, LinkedIn/GitHub trong file dữ liệu mẫu là placeholder; mọi thành viên tạm dùng chung email `thangnguyengia.se@gmail.com`. | Thay bằng dữ liệu thật trước launch | BA / từng thành viên | Cần dữ liệu thật |
-| **A4** | Giả định: cách đăng nhập cho Admin (FR-10) chưa chọn. | Chốt tại `/architect-design` | Architect / PM | Mở (P2) |
+| **A1** | Giả định: giai đoạn hiện tại cố định 4 thành viên (`PM`, `BA`, `FE`, `BE`), mỗi vai trò 1 người. | Theo User Story | BA / Stakeholder | ✅ decided |
+| **A2** | Giả định: chưa có dữ liệu analytics nền; cần gắn đo lường cơ bản khi launch production để xác lập baseline cho Success Metrics. | Gắn event tracking khi deploy prod | PM / FE | Ghi nhận |
+| **A3** | Giả định: thông tin hồ sơ trong `data/members.seed.json` có thể cập nhật trực tiếp qua trang Admin (`/admin`, `#12`) trước khi launch. | Quản lý qua `/admin` | BA / từng thành viên | ✅ decided |
+| **A4** | Cách đăng nhập cho Admin (FR-10 / `#12`). | HMAC-SHA256 signed `HttpOnly` cookie session với `ADMIN_PASSWORD` env var | Architect / PM | ✅ decided |
 
 ---
 
