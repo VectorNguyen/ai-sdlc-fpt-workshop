@@ -1,13 +1,29 @@
 services:
-  web:
+  be:
     build:
       context: .
-      dockerfile: Dockerfile
+      dockerfile: BE/Dockerfile
+    ports:
+      - "4000:4000"
+    environment:
+      NODE_ENV: production
+      PORT: 4000
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-TeamAdmin2026!}
+    volumes:
+      - ./BE/data:/app/BE/data
+    restart: unless-stopped
+
+  fe:
+    build:
+      context: .
+      dockerfile: FE/Dockerfile
+      args:
+        BACKEND_URL: http://be:4000
     ports:
       - "3000:3000"
     environment:
       NODE_ENV: production
-      MEMBERS_SEED_PATH: /app/data/members.seed.json
-    volumes:
-      - ./data/members.seed.json:/app/data/members.seed.json:ro
+      BACKEND_URL: http://be:4000
+    depends_on:
+      - be
     restart: unless-stopped

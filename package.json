@@ -1,35 +1,22 @@
 {
-  "name": "team-website",
+  "name": "team-website-monorepo",
   "version": "1.0.0",
   "private": true,
+  "workspaces": [
+    "BE",
+    "FE"
+  ],
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
-    "typecheck": "tsc --noEmit",
-    "test": "vitest run",
-    "test:watch": "vitest"
-  },
-  "dependencies": {
-    "lucide-react": "^0.511.0",
-    "next": "^15.5.0",
-    "react": "^19.1.0",
-    "react-dom": "^19.1.0",
-    "zod": "^3.24.4"
-  },
-  "devDependencies": {
-    "@testing-library/jest-dom": "^6.6.3",
-    "@testing-library/react": "^16.3.0",
-    "@testing-library/user-event": "^14.6.1",
-    "@types/node": "^22.15.0",
-    "@types/react": "^19.1.0",
-    "@types/react-dom": "^19.1.0",
-    "@vitejs/plugin-react": "^4.4.1",
-    "autoprefixer": "^10.4.21",
-    "jsdom": "^26.1.0",
-    "postcss": "^8.5.3",
-    "tailwindcss": "^3.4.17",
-    "typescript": "^5.8.3",
-    "vitest": "^3.1.3"
+    "dev:be": "npm --workspace=@team-website/be run dev",
+    "dev:fe": "npm --workspace=@team-website/fe run dev",
+    "typecheck:be": "npm --workspace=@team-website/be run typecheck",
+    "typecheck:fe": "npm --workspace=@team-website/fe run typecheck",
+    "typecheck": "npm run typecheck:be && npm run typecheck:fe",
+    "test:be": "npm --workspace=@team-website/be run test",
+    "test:fe": "npm --workspace=@team-website/fe run test",
+    "test": "npm run test:be && npm run test:fe",
+    "build:be": "npm --workspace=@team-website/be run build",
+    "build:fe": "npm --workspace=@team-website/fe run build",
+    "build": "npm run build:be && npm run build:fe"
   }
 }

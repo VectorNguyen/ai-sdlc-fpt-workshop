@@ -7,7 +7,8 @@ on:
     branches: [main]
 
 jobs:
-  quality-gate:
+  be-quality-gate:
+    name: BE (Typecheck, API Tests, Build)
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -22,11 +23,36 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Typecheck (strict)
-        run: npm run typecheck
+      - name: BE Typecheck (strict)
+        run: npm run typecheck:be
 
-      - name: Unit, API Contract & Component Tests
-        run: npm test
+      - name: BE API & Repository Tests
+        run: npm run test:be
 
-      - name: Production Build
-        run: npm run build
+      - name: BE Build
+        run: npm run build:be
+
+  fe-quality-gate:
+    name: FE (Typecheck, UI Tests, Build)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: FE Typecheck (strict)
+        run: npm run typecheck:fe
+
+      - name: FE Component Tests
+        run: npm run test:fe
+
+      - name: FE Production Build
+        run: npm run build:fe

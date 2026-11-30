@@ -1,6 +1,11 @@
 node_modules/
 .next/
-out/
+FE/.next/
+FE/out/
+FE/next-env.d.ts
+FE/tsconfig.tsbuildinfo
+BE/dist/
+BE/tsconfig.tsbuildinfo
 coverage/
 .env
 .env.local

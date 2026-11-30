@@ -1,0 +1,39 @@
+[
+  {
+    "id": "tp-01",
+    "name": "Vector Core Team Profile Website",
+    "tagline": "Cổng giới thiệu đội ngũ 4 vai trò (PM, BA, FE, BE) xây dựng chuẩn open-sdlc-skills",
+    "summary": "Website giới thiệu tổng quan đội ngũ, danh sách và hồ sơ chi tiết từng thành viên tải động qua REST API typed bằng Zod, tích hợp bộ lọc vai trò, form liên hệ trực tiếp và trang quản trị Admin.",
+    "category": "Web Platform",
+    "year": 2026,
+    "impactMetric": "First Load JS 122 kB · 100% CI & TDD Coverage",
+    "techStack": ["Next.js 15", "TypeScript", "Tailwind CSS", "Zod", "Vitest", "Docker"],
+    "involvedRoles": ["PM", "BA", "FE", "BE"],
+    "memberIds": ["pm-01", "ba-01", "fe-01", "be-01"],
+    "url": "https://github.com/VectorNguyen/AI_Th-c_Chi-n-"
+  },
+  {
+    "id": "tp-02",
+    "name": "B2B Partner Onboarding Portal",
+    "tagline": "Cổng tiếp nhận và đánh giá đối tác tự động hóa luồng duyệt hồ sơ",
+    "summary": "Chuẩn hóa quy trình đăng ký hợp tác cho hơn 120 doanh nghiệp B2B với giao diện responsive, kiểm tra tính hợp lệ dữ liệu tại API boundary và bảng theo dõi tiến độ theo thời gian thực.",
+    "category": "B2B SaaS",
+    "year": 2025,
+    "impactMetric": "Giảm 55% thời gian xét duyệt hồ sơ đối tác",
+    "techStack": ["React", "TypeScript", "Node.js", "PostgreSQL", "Docker"],
+    "involvedRoles": ["PM", "BA", "FE", "BE"],
+    "memberIds": ["pm-01", "ba-01", "fe-01", "be-01"]
+  },
+  {
+    "id": "tp-03",
+    "name": "Unified Design System & Analytics Kit",
+    "tagline": "Thư viện giao diện chuẩn WCAG AA kết hợp đo lường chuyển đổi",
+    "summary": "Bộ thành phần UI dùng chung cho 4 sản phẩm nội bộ kèm quy chuẩn kiểm thử tự động, rút ngắn thời gian dựng màn hình mới và đảm bảo đồng nhất trải nghiệm trên Mobile & Desktop.",
+    "category": "Design System",
+    "year": 2025,
+    "impactMetric": "Lighthouse Mobile 96/100 · Tăng 2× tốc độ giao hàng FE",
+    "techStack": ["TypeScript", "Tailwind CSS", "Storybook", "Testing Library", "Playwright"],
+    "involvedRoles": ["PM", "BA", "FE"],
+    "memberIds": ["pm-01", "ba-01", "fe-01"]
+  }
+]
